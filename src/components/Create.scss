@@ -1,0 +1,26 @@
+.create {
+  padding: 20px 0;
+  height: 100%;
+  &--form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    input {
+      width: 350px;
+      background-color: white;
+      outline: none;
+      padding: 10px 15px;
+      border-radius: 12px;
+    }
+    button {
+      width: 150px;
+      padding: 5px 20px;
+      background: #b38a05;
+      color: white;
+      font-size: 18px;
+      border-radius: 12px;
+    }
+  }
+}

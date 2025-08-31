@@ -1,0 +1,23 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: sans-serif;
+}
+a, button{
+cursor: pointer;
+}
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+.app {
+  min-height: 100vh;
+}
+body {
+  background: linear-gradient(
+    184.21deg,
+    #888686 19.04%,
+    rgba(0, 0, 0, 0.13) 73.38%,
+    rgba(136, 134, 134, 0) 81.77%
+  );
+}
