@@ -1,7 +1,7 @@
 import React from 'react'
 import './App.scss'
 import { Route, Routes } from 'react-router-dom'
-import Main from './components/main'
+import Main from './components/Main'
 import Create from './components/Create'
 import Update from './components/Update'
 
